@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block title %}Direktori Pengguna{% endblock %}
+{% block content %}<section class="container page-wrap"><div class="page-heading"><div><div class="eyebrow">USER DIRECTORY</div><h2>Direktori Pengguna</h2><p>Daftar akun yang terdaftar di platform SecureData.</p></div></div>
+ <div class="content-card"><div class="table-responsive"><table class="table align-middle"><thead><tr><th>Pengguna</th><th>Email</th><th>Role</th><th>Aksi</th></tr></thead><tbody>
+ {% for person in users %}<tr><td><div class="d-flex align-items-center gap-2"><span class="table-avatar">{{ person.name[:1]|upper }}</span><b>{{ person.name }}</b></div></td><td>{{ person.email }}</td><td><span class="role-tag">{{ person.role }}</span></td><td><a class="btn btn-sm btn-light border" href="{{ url_for('user_detail', user_id=person.id) }}">Lihat Detail</a></td></tr>{% endfor %}
+ </tbody></table></div></div></section>{% endblock %}

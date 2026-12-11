@@ -1,0 +1,7 @@
+﻿test_id,description,endpoint,iterations,baseline_mean_ms,secured_mean_ms,delta_mean_ms,overhead_percent,baseline_p95_ms,secured_p95_ms,delta_p95_ms,evaluation
+PT-04A,Home,/,100,0.343401,0.379375,0.035974,10.4758,0.5025,0.4874,-0.0151,INCREASED
+PT-04B,Login,/login,100,94.194603,90.957098,-3.237505,-3.437,109.6911,103.8531,-5.838,DECREASED
+PT-04C,Dashboard,/dashboard,100,2.680374,2.71473,0.034356,1.2818,3.9741,3.5555,-0.4186,INCREASED
+PT-04D,Profile,/profile,100,1.918606,2.526173,0.607567,31.6671,3.3111,3.8903,0.5792,INCREASED
+PT-04E,Own User Detail,/user/2,100,1.930287,2.675806,0.745519,38.6222,3.3001,3.7625,0.4624,INCREASED
+PT-04F,User List,/users,100,1.881642,2.549224,0.667582,35.4787,3.0191,3.4776,0.4585,INCREASED

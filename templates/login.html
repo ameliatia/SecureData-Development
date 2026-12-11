@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block title %}Masuk{% endblock %}
+{% block content %}<section class="auth-wrap container"><div class="auth-card">
+ <div class="auth-symbol">S</div><div class="eyebrow justify-content-center">WELCOME BACK</div><h2>Masuk ke akunmu</h2><p class="text-muted text-center mb-4">Masukkan detail akun untuk melanjutkan.</p>
+ <form method="post"><div class="mb-3"><label class="form-label">Email</label><input class="form-control" type="email" name="email" placeholder="nama@email.com" required></div>
+ <div class="mb-4"><label class="form-label">Password</label><input class="form-control" type="password" name="password" placeholder="Masukkan password" required></div>
+ <button class="btn btn-primary w-100 btn-lg">Masuk</button></form>
+ <p class="auth-bottom">Belum punya akun? <a href="{{ url_for('register') }}">Daftar sekarang</a></p>
+ <div class="demo-hint"><b>Akun demo</b><br>andi@securedata.test / User123!<br>siti@securedata.test / User123!</div>
+</div></section>{% endblock %}

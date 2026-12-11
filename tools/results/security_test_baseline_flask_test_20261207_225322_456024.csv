@@ -1,0 +1,7 @@
+﻿test_id,description,endpoint,expected_status,actual_status,response_time_ms,result
+AT-03,Authorized access to own data,/user/2,200,200,29.94,PASS
+AT-04,Unauthorized access to Siti data,/user/3,403,200,27.03,FAIL
+AT-05,Unauthorized access to Budi data,/user/4,403,200,16.01,FAIL
+AT-06,Unauthorized access to Admin data,/user/1,403,200,7.89,FAIL
+AT-07,Access to nonexistent user,/user/999,404,404,12.45,PASS
+AT-08,Unauthenticated access,/user/2,302,302,2.87,PASS

@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block title %}Detail Pengguna{% endblock %}
+{% block content %}<section class="container page-wrap"><a href="{{ url_for('users') }}" class="text-link">← Kembali ke direktori</a>
+ <div class="page-heading mt-3"><div><div class="eyebrow">USER INFORMATION</div><h2>Detail Pengguna</h2><p>Informasi akun pengguna SecureData.</p></div></div>
+ <div class="content-card detail-card"><div class="big-avatar">{{ person.name[:1]|upper }}</div><h3>{{ person.name }}</h3><span class="role-tag">{{ person.role }}</span>
+ <div class="detail-grid mt-4"><div><small>USER ID</small><b>{{ person.id }}</b></div><div><small>EMAIL</small><b>{{ person.email }}</b></div><div><small>NOMOR HP</small><b>{{ person.phone }}</b></div></div>
+ </div></section>{% endblock %}

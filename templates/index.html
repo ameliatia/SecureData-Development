@@ -1,0 +1,41 @@
+{% extends "base.html" %}{% block title %}Beranda{% endblock %}
+{% block content %}
+<section class="hero container">
+ <div class="row align-items-center g-5">
+  <div class="col-lg-6">
+   <div class="eyebrow"><span></span> USER DATA MANAGEMENT</div>
+   <h1>Kelola informasi akun dengan <em>lebih mudah.</em></h1>
+   <p class="lead-copy">Satu tempat untuk mengelola profil dan informasi akun. Sederhana, teratur, dan mudah digunakan.</p>
+   <div class="d-flex gap-3 flex-wrap mt-4">
+    <a class="btn btn-primary btn-lg" href="{{ url_for('register') }}">Mulai Sekarang <span class="ms-2">→</span></a>
+    <a class="btn btn-light btn-lg border" href="{{ url_for('login') }}">Masuk ke Akun</a>
+   </div>
+   <div class="hero-note mt-4"><span class="dot"></span> Platform demo untuk pengelolaan data pengguna</div>
+  </div>
+  <div class="col-lg-6">
+   <div class="preview-card">
+    <div class="preview-top"><div class="window-dots"><i></i><i></i><i></i></div><span>securedata.app / dashboard</span></div>
+    <div class="preview-body">
+     <div class="d-flex justify-content-between align-items-center"><div><small class="muted">OVERVIEW</small><h4 class="mt-1">Dashboard</h4></div><div class="avatar">TA</div></div>
+     <div class="row g-3 mt-2">
+      <div class="col-6"><div class="mini-stat"><small>Total pengguna</small><strong>128</strong><span>Data akun terdaftar</span></div></div>
+      <div class="col-6"><div class="mini-stat"><small>Status akun</small><strong class="text-success">Aktif</strong><span>Akun kamu siap digunakan</span></div></div>
+     </div>
+     <div class="fake-table mt-4"><div class="d-flex justify-content-between mb-3"><b>Aktivitas terbaru</b><small class="muted">Lihat semua</small></div>
+      <div class="fake-row"><span class="fake-avatar">AR</span><span><b>Andi Rahman</b><small>andi@example.test</small></span><span class="status">Aktif</span></div>
+      <div class="fake-row"><span class="fake-avatar purple">NS</span><span><b>Nadia Safitri</b><small>nadia@example.test</small></span><span class="status">Aktif</span></div>
+      <div class="fake-row"><span class="fake-avatar orange">BP</span><span><b>Bima Putra</b><small>bima@example.test</small></span><span class="status">Aktif</span></div>
+     </div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="container feature-strip">
+ <div class="row g-4">
+  <div class="col-md-4"><div class="feature"><div class="feature-icon">01</div><h5>Kelola profil</h5><p>Perbarui informasi akun dalam satu halaman.</p></div></div>
+  <div class="col-md-4"><div class="feature"><div class="feature-icon">02</div><h5>Direktori pengguna</h5><p>Lihat daftar akun yang terdaftar di platform.</p></div></div>
+  <div class="col-md-4"><div class="feature"><div class="feature-icon">03</div><h5>Akses terpusat</h5><p>Masuk untuk mengakses fitur pengelolaan akun.</p></div></div>
+ </div>
+</section>
+{% endblock %}

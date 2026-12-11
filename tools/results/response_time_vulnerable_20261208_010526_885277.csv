@@ -1,0 +1,7 @@
+﻿test_id,description,endpoint,method,application_mode,iterations,expected_status,actual_status,min_ms,max_ms,mean_ms,median_ms,std_dev_ms,p95_ms
+PT-04A,Home,/,GET,vulnerable,100,200,200,0.2848,0.7193,0.343401,0.31495,0.074363,0.5025
+PT-04B,Login,/login,POST,vulnerable,100,302,302,86.1587,166.8238,94.194603,89.88955,12.119392,109.6911
+PT-04C,Dashboard,/dashboard,GET,vulnerable,100,200,200,2.1063,12.3262,2.680374,2.30995,1.194636,3.9741
+PT-04D,Profile,/profile,GET,vulnerable,100,200,200,1.5364,4.0061,1.918606,1.70905,0.526553,3.3111
+PT-04E,Own User Detail,/user/2,GET,vulnerable,100,200,200,1.5465,4.7331,1.930287,1.73755,0.536109,3.3001
+PT-04F,User List,/users,GET,vulnerable,100,200,200,1.6077,3.8633,1.881642,1.73355,0.438216,3.0191

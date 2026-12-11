@@ -1,0 +1,7 @@
+﻿test_id,description,expected_status,baseline_status,secured_status,baseline_result,secured_result,baseline_time_ms,secured_time_ms,evaluation
+AT-03,Authorized access to own data,200,200,200,PASS,PASS,29.94,28.01,MAINTAINED
+AT-04,Unauthorized access to Siti data,403,200,403,FAIL,PASS,27.03,11.62,IMPROVED
+AT-05,Unauthorized access to Budi data,403,200,403,FAIL,PASS,16.01,5.67,IMPROVED
+AT-06,Unauthorized access to Admin data,403,200,403,FAIL,PASS,7.89,5.65,IMPROVED
+AT-07,Access to nonexistent user,404,404,404,PASS,PASS,12.45,6.35,MAINTAINED
+AT-08,Unauthenticated access,302,302,302,PASS,PASS,2.87,1.66,MAINTAINED

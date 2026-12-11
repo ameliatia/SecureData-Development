@@ -1,0 +1,2 @@
+{% extends "base.html" %}{% block title %}{{ code }}{% endblock %}
+{% block content %}<section class="auth-wrap container"><div class="auth-card text-center"><div class="auth-symbol">!</div><h2>{{ code }}</h2><p class="text-muted">{{ message }}</p><a class="btn btn-primary mt-3" href="{{ url_for('dashboard') }}">Kembali ke Dashboard</a></div></section>{% endblock %}

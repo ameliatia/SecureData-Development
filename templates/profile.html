@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block title %}Profil Saya{% endblock %}
+{% block content %}<section class="container page-wrap"><div class="page-heading"><div><div class="eyebrow">ACCOUNT SETTINGS</div><h2>Profil Saya</h2><p>Kelola informasi yang terhubung dengan akunmu.</p></div></div>
+ <div class="row g-4"><div class="col-lg-4"><div class="content-card profile-summary"><div class="big-avatar">{{ user.name[:1]|upper }}</div><h4>{{ user.name }}</h4><p>{{ user.email }}</p><span class="role-tag">{{ user.role }}</span></div></div>
+ <div class="col-lg-8"><div class="content-card"><h5>Informasi pribadi</h5><p class="muted mb-4">Perbarui detail profil akun.</p>
+ <form method="post"><div class="mb-3"><label class="form-label">Nama lengkap</label><input class="form-control" name="name" value="{{ user.name }}" required></div>
+ <div class="mb-3"><label class="form-label">Email</label><input class="form-control" value="{{ user.email }}" disabled><div class="form-text">Email tidak dapat diubah pada versi demo ini.</div></div>
+ <div class="mb-4"><label class="form-label">Nomor HP</label><input class="form-control" name="phone" value="{{ user.phone }}" required></div>
+ <button class="btn btn-primary px-4">Simpan Perubahan</button></form></div></div></div>
+</section>{% endblock %}
